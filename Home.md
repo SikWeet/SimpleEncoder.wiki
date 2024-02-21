@@ -64,7 +64,7 @@ print(str_decoded)
 `Run it and check out the code!`
 
 
-# real Example 2:
+### real Example 2:
 ```python
 from SimpleEncode import SimpleEncode as SE
 
