@@ -33,7 +33,7 @@ str_encode = SE.Encode(data: str | dict, config: Config = Config())
 
 ***
 
-### Starting encode:
+### Starting decode:
 ```python
 from SimpleEncode import SimpleEncode as SE
 # or
