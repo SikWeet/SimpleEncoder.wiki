@@ -1,4 +1,4 @@
-# SimpleEncode library documentation
+# SimpleEncoder library documentation
 
 ### Starting setting config:
 ```python
