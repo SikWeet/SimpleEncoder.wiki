@@ -35,9 +35,9 @@ str_encode = SE.Encode(data: str | dict, config: Config = Config())
 
 ### Starting decode:
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 # or
-# from SimpleEncode.SimpleEncode import Decode, Config
+# from SimpleEncoder.SimpleEncode import Decode, Config
 
 config = Config(...)
 
@@ -52,7 +52,7 @@ str_encode = SE.Decode(data: str | dict, config: Config = Config())
 ### Real examples:
 
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 
 str_encoded = SE.Encode(data="My secret password is OneToTwo")
 # or: SE.Encode("My secret password is OneToTwo")
@@ -66,7 +66,7 @@ print(str_decoded)
 
 ### real Example 2:
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 
 mydict = dict(username="MyName", firstname="NyFirstName", lastname="MyLastName", welcome_me=True)
 
