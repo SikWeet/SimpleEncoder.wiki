@@ -1,11 +1,11 @@
-# Documentation SimpleEncode Hash:
+# Documentation SimpleEncoder Hash:
 
 ### Starting md5:
 
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 # or:
-# from SimpleEncode.hash import Hash
+# from SimpleEncoder.hash import Hash
 
 str_hashed = SE.Hash(config: Config = Config()).md5(string: str)
 
@@ -27,9 +27,9 @@ print(str_hashed)
 ### Starting password:
 
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 # or:
-# from SimpleEncode.hash import Hash
+# from SimpleEncoder.hash import Hash
 
 password_hashed = SE.Hash(config: Config = Config()).password(string: str)
 
@@ -50,9 +50,9 @@ print(password_hashed)
 ### Starting password equals:
 
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 # or:
-# from SimpleEncode.hash import Hash
+# from SimpleEncoder.hash import Hash
 
 password_hashed = SE.Hash(config: Config = Config()).password_equals(password:str, string: str)
 
