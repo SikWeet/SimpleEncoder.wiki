@@ -2,9 +2,9 @@
 
 ### Starting setting config:
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 # or
-# from SimpleEncode.SimpleEncode import Config
+# from SimpleEncoder.SimpleEncode import Config
 
 config = SE.config(encoding: str = "UTF-8", use_rich_print: bool = True, encode_bool:bool = False, md5_solt: str = "solt")
 ```
@@ -18,9 +18,9 @@ config = SE.config(encoding: str = "UTF-8", use_rich_print: bool = True, encode_
 
 ### Starting encode:
 ```python
-from SimpleEncode import SimpleEncode as SE
+from SimpleEncoder import SimpleEncode as SE
 # or
-# from SimpleEncode.SimpleEncode import Encode, Config
+# from SimpleEncoder.SimpleEncode import Encode, Config
 
 config = Config(...)
 
